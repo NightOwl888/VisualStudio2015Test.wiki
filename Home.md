@@ -80,5 +80,5 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-patch-stems X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt` --encoding UTF-16`
+`dotnet lucene-cli.dll analysis stempel-patch-stems X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt --encoding UTF-16`
 
