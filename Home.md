@@ -6,13 +6,15 @@ Utilities to manage specialized analyzers.
 
 ## Subcommands
 
-[analysis-stempel-compile-stems](#analysis-stempel-compile-stems)
+[stempel-compile-stems](#stempel-compile-stems)
 
 ---------------------------------
 
+# stempel-compile-stems
+
 ### Name
 
-<a href="analysis-stempel-compile-stems">`analysis-stempel-compile-stems`</a> - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
 
 ### Synopsis
 
