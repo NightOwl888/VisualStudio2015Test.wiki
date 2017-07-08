@@ -12,7 +12,7 @@ Utilities to manage specialized analyzers.
 
 ### Name
 
-<a href="analysis-stempel-compile-stems"></a>`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+<a href="analysis-stempel-compile-stems">`analysis-stempel-compile-stems`</a> - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
 
 ### Synopsis
 
