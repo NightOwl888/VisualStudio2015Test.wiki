@@ -22,37 +22,27 @@ Demos for various Lucene.Net functionality including C# code samples.
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-associations-facets` - Shows example usage of category associations.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo associations-facets [-src|--view-source-code] [-out|--output-source-code]
 ```
-
-### Description
-
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-### Arguments
-
-`STEMMING_ALGORITHM`
-
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-src|--view-source-code`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo associations-facets`
 
 
 ---------------------------------
@@ -61,37 +51,27 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-distance-facets` - Shows simple usage of dynamic range faceting, using the expressions module to calculate distance.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo distance-facets [-src|--view-source-code] [-out|--output-source-code]
 ```
-
-### Description
-
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-### Arguments
-
-`STEMMING_ALGORITHM`
-
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-src|--view-source-code`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo distance-facets`
 
 ---------------------------------
 
@@ -99,37 +79,27 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-expression-aggregation-facets` - Shows facets aggregation by an expression.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo expression-aggregation-facets [-src|--view-source-code] [-out|--output-source-code]
 ```
-
-### Description
-
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-### Arguments
-
-`STEMMING_ALGORITHM`
-
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-src|--view-source-code`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo expression-aggregation-facets`
 
 
 ---------------------------------
@@ -138,37 +108,46 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-index-files` - Index all files under a directory.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo index-files <INDEX_DIRECTORY> <SOURCE_DIRECTORY> [-u|--update]
+dotnet lucene-cli.dll demo index-files [-src|--view-source-code] [-out|--output-source-code]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+This demo can be used to learn how to build a Lucene.Net index. After the index has been built, you can run the [search-files demo](#search-files) to run queries against it.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+The directory of the index.
 
-`STEMMER_TABLE_FILE`
+`SOURCE_DIRECTORY`
 
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The source directory containing the files to index. This directory will be analyzed recursively.
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-u|--update`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Adds new documents to an existing index. If not supplied, any existing index in the `INDEX_DIRECTORY` will be overwritten.
+
+`-src|--view-source-code`
+
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo index-files X:\test-index C:\Users\BGates\Documents`
 
 
 ---------------------------------
@@ -177,37 +156,28 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-multi-category-lists-facets` - Demonstrates indexing categories into different indexed fields.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo multi-category-lists-facets [-src|--view-source-code] [-out|--output-source-code]
 ```
-
-### Description
-
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-### Arguments
-
-`STEMMING_ALGORITHM`
-
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-src|--view-source-code`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
+
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo multi-category-lists-facets`
 
 
 ---------------------------------
@@ -216,38 +186,66 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-search-files` - Simple command-line based search demo.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo search-files <INDEX_DIRECTORY> [-f|--field] [-r|--repeat] [-qf|--queries-file] [-q|--query] [--raw] [-p|--page-size]
+dotnet lucene-cli.dll demo search-files [-src|--view-source-code] [-out|--output-source-code]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Run the [index-files demo](#index-files) first to generate an index to search.
+
+> NOTE: To run queries interactively in the console, omit both the `--queries-file` and the `--query` arguments.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The directory of the index that has previously been created using the [index-files demo](#index-files).
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-f|--field <FIELD>`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+The index field to use in the search. If not supplied, defaults to `contents`.
 
-### Example
+`-r|--repeat <NUMBER>`
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+Repeat the search and time as a benchmark.
 
+`-qf|--queries-file <PATH>`
+
+A file containing the queries to perform.
+
+`-q|--query <QUERY>`
+
+A query to perform.
+
+`--raw`
+
+Output raw format.
+
+`-p|--page-size <NUMBER>`
+
+Hits per page to display.
+
+`-src|--view-source-code`
+
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
+
+### Examples
+
+`dotnet lucene-cli.dll demo search-files X:\test-index -p 15 --raw`
+
+`dotnet lucene-cli.dll demo search-files X:\test-index --field path --query foobar`
 
 ---------------------------------
 
@@ -255,37 +253,27 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-simple-facets` - Shows simple usage of faceted indexing and searching.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo simple-facets [-src|--view-source-code] [-out|--output-source-code]
 ```
-
-### Description
-
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-### Arguments
-
-`STEMMING_ALGORITHM`
-
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-src|--view-source-code`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo simple-facets`
 
 
 ---------------------------------
@@ -294,27 +282,13 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`analysis-stempel-compile-stems` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`demo-simple-sorted-set-facets` - Shows simple usage of faceted indexing and search using SortedSetDocValuesFacetField and SortedSetDocValuesFacetCounts.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-|--encoding]
+dotnet lucene-cli.dll demo simple-sorted-set-facets [-src|--view-source-code] [-out|--output-source-code]
 ```
-
-### Description
-
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-### Arguments
-
-`STEMMING_ALGORITHM`
-
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
 
@@ -324,6 +298,6 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll demo simple-sorted-set-facets`
 
 
