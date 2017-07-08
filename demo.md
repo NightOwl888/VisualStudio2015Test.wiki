@@ -179,6 +179,33 @@ Outputs the source code to the specified directory.
 
 `dotnet lucene-cli.dll demo multi-category-lists-facets`
 
+---------------------------------
+
+# range-facets
+
+### Name
+
+`demo-range-facets` - Shows simple usage of dynamic range faceting.
+
+### Synopsis
+
+```
+dotnet lucene-cli.dll demo range-facets [-src|--view-source-code] [-out|--output-source-code]
+```
+
+### Options
+
+`-src|--view-source-code`
+
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
+
+### Example
+
+`dotnet lucene-cli.dll demo range-facets`
 
 ---------------------------------
 
