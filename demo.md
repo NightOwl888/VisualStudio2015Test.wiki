@@ -292,9 +292,13 @@ dotnet lucene-cli.dll demo simple-sorted-set-facets [-src|--view-source-code] [-
 
 ### Options
 
-`-e|--encoding <ENCODING>`
+`-src|--view-source-code`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Prints the source code to the console. Use `SPACE` or `n` to move to the next page of text, `ENTER` to scroll to the next line of text, `q` or `x` to quit.
+
+`-out|--output-source-code <DIRECTORY>`
+
+Outputs the source code to the specified directory.
 
 ### Example
 
