@@ -26,9 +26,7 @@ Demos for various Lucene.Net functionality including C# code samples.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo associations-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll demo associations-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -46,7 +44,7 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo associations-facets`
+<code>dotnet lucene-cli.dll demo associations-facets</code>
 
 
 ---------------------------------
@@ -59,9 +57,7 @@ Outputs the source code to the specified directory.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo distance-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll demo distance-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -79,7 +75,7 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo distance-facets`
+<code>dotnet lucene-cli.dll demo distance-facets</code>
 
 ---------------------------------
 
@@ -91,9 +87,7 @@ Outputs the source code to the specified directory.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo expression-aggregation-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll demo expression-aggregation-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -111,7 +105,7 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo expression-aggregation-facets`
+<code>dotnet lucene-cli.dll demo expression-aggregation-facets</code>
 
 
 ---------------------------------
@@ -163,7 +157,9 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo index-files X:\test-index C:\Users\BGates\Documents`
+Indexes the contents of `C:\Users\BGates\Documents\` and places the Lucene.Net index in `X:\test-index\`.
+
+<code>dotnet lucene-cli.dll demo index-files X:\test-index C:\Users\BGates\Documents</code>
 
 
 ---------------------------------
@@ -176,9 +172,7 @@ Outputs the source code to the specified directory.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo multi-category-lists-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll demo multi-category-lists-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -197,7 +191,7 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo multi-category-lists-facets`
+<code>dotnet lucene-cli.dll demo multi-category-lists-facets</code>
 
 ---------------------------------
 
@@ -209,9 +203,7 @@ Outputs the source code to the specified directory.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo range-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll demo range-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -229,7 +221,7 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo range-facets`
+<code>dotnet lucene-cli.dll demo range-facets</code>
 
 ---------------------------------
 
@@ -298,9 +290,13 @@ Outputs the source code to the specified directory.
 
 ### Examples
 
-`dotnet lucene-cli.dll demo search-files X:\test-index -p 15 --raw`
+Search the index located in the `X:\test-index` directory interactively, showing 15 results per page in raw format:
 
-`dotnet lucene-cli.dll demo search-files X:\test-index --field path --query foobar`
+<code>dotnet lucene-cli.dll demo search-files X:\test-index -p 15 --raw</code>
+
+Run the query "foobar" against the "path" field in the index located in the `X:\test-index` directory:
+
+<code>dotnet lucene-cli.dll demo search-files X:\test-index --field path --query foobar</code>
 
 ---------------------------------
 
@@ -312,9 +308,7 @@ Outputs the source code to the specified directory.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo simple-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+</code>dotnet lucene-cli.dll demo simple-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -332,7 +326,7 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo simple-facets`
+<code>dotnet lucene-cli.dll demo simple-facets</code>
 
 
 ---------------------------------
@@ -345,9 +339,7 @@ Outputs the source code to the specified directory.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll demo simple-sorted-set-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll demo simple-sorted-set-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]</code>
 
 ### Options
 
@@ -365,6 +357,6 @@ Outputs the source code to the specified directory.
 
 ### Example
 
-`dotnet lucene-cli.dll demo simple-sorted-set-facets`
+<code>dotnet lucene-cli.dll demo simple-sorted-set-facets</code>
 
 
