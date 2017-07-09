@@ -30,9 +30,7 @@ Utilities to manage specialized analyzers.
 
 ### Synopsis
 
-<code>
-dotnet lucene-cli.dll index check [<INDEX_DIRECTORY>] [-v|--verbose] [-c|--cross-check-term-vectors] [-dir|--directory-type] [-s|--segment] [?|-h|--help]
-</code>
+<code>dotnet lucene-cli.dll index check [<INDEX_DIRECTORY>] [-v|--verbose] [-c|--cross-check-term-vectors] [-dir|--directory-type] [-s|--segment] [?|-h|--help]</code>
 
 ### Description
 
@@ -70,9 +68,9 @@ Only check the specified segment(s). This can be specified multiple times, to ch
 
 ### Examples
 
-`dotnet lucene-cli.dll index check X:\lucenenet-index -v -s _1j_Lucene41_0 -s _2u_Lucene41_0`
+<code>dotnet lucene-cli.dll index check X:\lucenenet-index -v -s _1j_Lucene41_0 -s _2u_Lucene41_0</code>
 
-`dotnet lucene-cli.dll index check C:\taxonomy --directory-type MMapDirectory`
+<code>dotnet lucene-cli.dll index check C:\taxonomy --directory-type MMapDirectory</code>
 
 
 ---------------------------------
@@ -85,9 +83,7 @@ Only check the specified segment(s). This can be specified multiple times, to ch
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index copy-segments <INPUT_DIRECTORY> <OUTPUT_DIRECTORY> <SEGMENT>[ <SEGMENT_2>...] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index copy-segments <INPUT_DIRECTORY> <OUTPUT_DIRECTORY> <SEGMENT>[ <SEGMENT_2>...] [?|-h|--help]</code>
 
 ### Description
 
@@ -115,7 +111,7 @@ Prints out a short help for the command.
 
 ### Example
 
-`dotnet lucene-cli.dll index copy-segments X:\lucene-index X:\output _71_Lucene41_0`
+<code>dotnet lucene-cli.dll index copy-segments X:\lucene-index X:\output _71_Lucene41_0</code>
 
 
 ---------------------------------
@@ -128,9 +124,7 @@ Prints out a short help for the command.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index delete-segments <INDEX_DIRECTORY> <SEGMENT>[ <SEGMENT_2>...] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index delete-segments <INDEX_DIRECTORY> <SEGMENT>[ <SEGMENT_2>...] [?|-h|--help]</code>
 
 ### Description
 
@@ -154,7 +148,7 @@ Prints out a short help for the command.
 
 ### Example
 
-`dotnet lucene-cli.dll index delete-segments X:\category-data _8c _83`
+<code>dotnet lucene-cli.dll index delete-segments X:\category-data _8c _83</code>
 
 
 ---------------------------------
@@ -167,9 +161,7 @@ Prints out a short help for the command.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index extract-cfs <CFS_FILE_NAME> [-dir|--directory-type] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index extract-cfs <CFS_FILE_NAME> [-dir|--directory-type] [?|-h|--help]</code>
 
 ### Description
 
@@ -195,9 +187,9 @@ The FSDirectory implementation to use. If ommitted, it defaults to the optimal F
 
 ### Examples
 
-`dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_81.cfs`
+<code>dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_81.cfs</code>
 
-`dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_64.cfs --directory-type SimpleFSDirectory`
+<code>dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_64.cfs --directory-type SimpleFSDirectory</code>
 
 ---------------------------------
 
@@ -209,9 +201,7 @@ The FSDirectory implementation to use. If ommitted, it defaults to the optimal F
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index fix [<INDEX_DIRECTORY>] [-v|--verbose] [-c|--cross-check-term-vectors] [-dir|--directory-type] [--dry-run] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index fix [<INDEX_DIRECTORY>] [-v|--verbose] [-c|--cross-check-term-vectors] [-dir|--directory-type] [--dry-run] [?|-h|--help]</code>
 
 ### Description
 
@@ -249,9 +239,9 @@ Doesn't change the index, but reports any actions that would be taken if this op
 
 ### Examples
 
-`dotnet lucene-cli.dll index fix X:\product-index --verbose --dry-run`
+<code>dotnet lucene-cli.dll index fix X:\product-index --verbose --dry-run</code>
 
-`dotnet lucene-cli.dll index fix X:\product-index -c`
+<code>dotnet lucene-cli.dll index fix X:\product-index -c</code>
 
 ---------------------------------
 
@@ -263,9 +253,7 @@ Doesn't change the index, but reports any actions that would be taken if this op
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index list-cfs <CFS_FILE_NAME> [-dir|--directory-type] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index list-cfs <CFS_FILE_NAME> [-dir|--directory-type] [?|-h|--help]</code>
 
 ### Description
 
@@ -289,7 +277,7 @@ The FSDirectory implementation to use. If omitted, defaults to the optimal FSDir
 
 ### Example
 
-`dotnet lucene-cli.dll index list-cfs X:\categories -dir NIOFSDirectory`
+<code>dotnet lucene-cli.dll index list-cfs X:\categories -dir NIOFSDirectory</code>
 
 
 ---------------------------------
@@ -302,9 +290,7 @@ The FSDirectory implementation to use. If omitted, defaults to the optimal FSDir
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index list-high-freq-terms [<INDEX_DIRECTORY>] [-t|--total-term-frequency] [-n|--number-of-terms] [-f|--field] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index list-high-freq-terms [<INDEX_DIRECTORY>] [-t|--total-term-frequency] [-n|--number-of-terms] [-f|--field] [?|-h|--help]</code>
 
 ### Description
 
@@ -337,9 +323,9 @@ The field to consider. If omitted, considers all fields.
 
 ### Examples
 
-`dotnet lucene-cli.dll index list-high-freq-terms F:\product-index --total-term-frequency --field description`
+<code>dotnet lucene-cli.dll index list-high-freq-terms F:\product-index --total-term-frequency --field description</code>
 
-`dotnet lucene-cli.dll index list-high-freq-terms C:\lucene-index --f name -n 30`
+<code>dotnet lucene-cli.dll index list-high-freq-terms C:\lucene-index --f name -n 30</code>
 
 ---------------------------------
 
@@ -351,9 +337,7 @@ The field to consider. If omitted, considers all fields.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index list-segments [<INDEX_DIRECTORY>] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index list-segments [<INDEX_DIRECTORY>] [?|-h|--help]</code>
 
 ### Description
 
@@ -373,7 +357,7 @@ Prints out a short help for the command.
 
 ### Example
 
-`dotnet lucene-cli.dll index list-segments X:\lucene-index`
+<code>dotnet lucene-cli.dll index list-segments X:\lucene-index</code>
 
 
 ---------------------------------
@@ -386,9 +370,7 @@ Prints out a short help for the command.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index list-taxonomy-stats [<INDEX_DIRECTORY>] [-tree|--show-tree] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index list-taxonomy-stats [<INDEX_DIRECTORY>] [-tree|--show-tree] [?|-h|--help]</code>
 
 ### Description
 
@@ -414,7 +396,7 @@ Recursively lists all descendant nodes.
 
 ### Example
 
-`dotnet lucene-cli.dll index list-taxonomy-stats X:\category-taxonomy-index -tree`
+<code>dotnet lucene-cli.dll index list-taxonomy-stats X:\category-taxonomy-index -tree</code>
 
 
 ---------------------------------
@@ -427,9 +409,7 @@ Recursively lists all descendant nodes.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index list-term-info <INDEX_DIRECTORY> <FIELD> <TERM> [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index list-term-info <INDEX_DIRECTORY> <FIELD> <TERM> [?|-h|--help]</code>
 
 ### Description
 
@@ -457,7 +437,7 @@ Prints out a short help for the command.
 
 ### Example
 
-`dotnet lucene-cli.dll index list-term-info C:\project-index`
+<code>dotnet lucene-cli.dll index list-term-info C:\project-index</code>
 
 
 ---------------------------------
@@ -470,9 +450,7 @@ Prints out a short help for the command.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index merge <OUTPUT_DIRECTORY> <INPUT_DIRECTORIES> [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index merge <OUTPUT_DIRECTORY> <INPUT_DIRECTORY> <INPUT_DIRECTORY_2>[ <INPUT_DIRECTORY_N>...] [?|-h|--help]</code>
 
 ### Description
 
@@ -484,7 +462,7 @@ Merges the the input index directories into a combined index at the output direc
 
 The output directory to merge the input indexes into.
 
-`INPUT_DIRECTORIES`
+`INPUT_DIRECTORY, INPUT_DIRECTORY_2, INPUT_DIRECTORY_N`
 
 Two or more input index directories, separated by a space.
 
@@ -496,7 +474,7 @@ Prints out a short help for the command.
 
 ### Example
 
-`dotnet lucene-cli.dll index merge X:\merged-index C:\product-index1 C:\product-index2`
+<code>dotnet lucene-cli.dll index merge X:\merged-index C:\product-index1 C:\product-index2</code>
 
 
 ---------------------------------
@@ -509,9 +487,7 @@ Prints out a short help for the command.
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index split <OUTPUT_DIRECTORY> <INPUT_DIRECTORIES> [-n|--number-of-parts] [-s|--sequential] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index split <OUTPUT_DIRECTORY> <INPUT_DIRECTORY>[ <INPUT_DIRECTORY_2>...] [-n|--number-of-parts] [-s|--sequential] [?|-h|--help]</code>
 
 ### Description
 
@@ -529,7 +505,7 @@ The disadvantage of this tool is that source index needs to be read as many time
 
 Path to output directory to contain partial indexes.
 
-`INPUT_DIRECTORIES`
+`INPUT_DIRECTORY, INPUT_DIRECTORY_2`
 
 The path of the source index, which can have deletions and can have multiple segments (or multiple readers). Multiple values can be supplied separated by a space.
 
@@ -549,9 +525,9 @@ Sequential doc-id range split (default is round-robin).
 
 ### Example
 
-`dotnet lucene-cli.dll index split X:\new-index X:\old-index --sequential`
+<code>dotnet lucene-cli.dll index split X:\new-index X:\old-index --sequential</code>
 
-`dotnet lucene-cli.dll index split T:\out T:\in -n 4`
+<code>dotnet lucene-cli.dll index split T:\out T:\in -n 4</code>
 
 ---------------------------------
 
@@ -563,9 +539,7 @@ Sequential doc-id range split (default is round-robin).
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll index upgrade [<INDEX_DIRECTORY>] [-d|--delete-prior-commits] [-v|--verbose] [-dir|--directory-type] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll index upgrade [<INDEX_DIRECTORY>] [-d|--delete-prior-commits] [-v|--verbose] [-dir|--directory-type] [?|-h|--help]</code>
 
 ### Description
 
@@ -601,6 +575,6 @@ The FSDirectory implementation to use. Defaults to the optional FSDirectory for 
 
 ### Examples
 
-`dotnet lucene-cli.dll index upgrade X:\lucene-index -dir SimpleFSDirectory`
+<code>dotnet lucene-cli.dll index upgrade X:\lucene-index -dir SimpleFSDirectory</code>
 
-`dotnet lucene-cli.dll index upgrade C:\indexes\category-index --verbose --delete-prior-commits`
+<code>dotnet lucene-cli.dll index upgrade C:\indexes\category-index --verbose --delete-prior-commits</code>
