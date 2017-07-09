@@ -68,7 +68,11 @@ Only check the specified segment(s). This can be specified multiple times, to ch
 
 ### Examples
 
+Check the index located at `X:\lucenenet-index\` verbosely, scanning only the segments named `_1j_Lucene41_0` and `_2u_Lucene41_0` for problems:
+
 <code>dotnet lucene-cli.dll index check X:\lucenenet-index -v -s _1j_Lucene41_0 -s _2u_Lucene41_0</code>
+
+Check the index located at `C:\taxonomy\` using the `MMapDirectory` memory-mapped directory implementation:
 
 <code>dotnet lucene-cli.dll index check C:\taxonomy --directory-type MMapDirectory</code>
 
@@ -99,7 +103,7 @@ The directory of the index to copy.
 
 The directory of the destination index.
 
-`SEGMENT`
+`SEGMENT, SEGMENT_2`
 
 The segments to copy, separated by a space.
 
@@ -110,6 +114,8 @@ The segments to copy, separated by a space.
 Prints out a short help for the command.
 
 ### Example
+
+Copy the `_71_Lucene41_0` segment from the index located at `X:\lucene-index` to the index located at `X:\output`:
 
 <code>dotnet lucene-cli.dll index copy-segments X:\lucene-index X:\output _71_Lucene41_0</code>
 
@@ -147,6 +153,8 @@ The segments to delete, separated by a space.
 Prints out a short help for the command.
 
 ### Example
+
+Delete the segments named `_8c` and `_83` from the index located at `X:\category-data\`:
 
 <code>dotnet lucene-cli.dll index delete-segments X:\category-data _8c _83</code>
 
@@ -187,7 +195,11 @@ The FSDirectory implementation to use. If ommitted, it defaults to the optimal F
 
 ### Examples
 
+Extract the files from the compound file at `X:\lucene-index\_81.cfs` to the current working directory:
+
 <code>dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_81.cfs</code>
+
+Extract the files from the compound file at `X:\lucene-index\_64.cfs` to the current working directory using the `SimpleFSDirectory` implementation:
 
 <code>dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_64.cfs --directory-type SimpleFSDirectory</code>
 
@@ -231,7 +243,7 @@ Cross check term vectors.
 
 `-dir|--directory-type <DIRECTORY_TYPE>`
 
-The FSDirectory implementation to use. If omitted, it defaults to the optimal FSDirectory for your OS platform.
+The `FSDirectory` implementation to use. If omitted, it defaults to the optimal `FSDirectory` for your OS platform.
 
 `--dry-run`
 
@@ -239,7 +251,11 @@ Doesn't change the index, but reports any actions that would be taken if this op
 
 ### Examples
 
+Check what a fix operation would do if run on the index located at `X:\product-index\`, using verbose output:
+
 <code>dotnet lucene-cli.dll index fix X:\product-index --verbose --dry-run</code>
+
+Fix the index located at `X:\product-index` and cross check term vectors:
 
 <code>dotnet lucene-cli.dll index fix X:\product-index -c</code>
 
@@ -273,11 +289,13 @@ Prints out a short help for the command.
 
 `-dir|--directory-type <DIRECTORY_TYPE>`
 
-The FSDirectory implementation to use. If omitted, defaults to the optimal FSDirectory for your OS platform.
+The `FSDirectory` implementation to use. If omitted, defaults to the optimal `FSDirectory` for your OS platform.
 
 ### Example
 
-<code>dotnet lucene-cli.dll index list-cfs X:\categories -dir NIOFSDirectory</code>
+Lists the files within the `X:\categories\_53.cfs` compound file using the `NIOFSDirectory` directory implementation:
+
+<code>dotnet lucene-cli.dll index list-cfs X:\categories\_53.cfs -dir NIOFSDirectory</code>
 
 
 ---------------------------------
@@ -323,7 +341,11 @@ The field to consider. If omitted, considers all fields.
 
 ### Examples
 
+List the high frequency terms in the index located at `F:\product-index\` on the `description` field, reporting both document frequency and term frequency:
+
 <code>dotnet lucene-cli.dll index list-high-freq-terms F:\product-index --total-term-frequency --field description</code>
+
+List the high frequency terms in the index located at `C:\lucene-index\` on the `name` field, tracking 30 terms:
 
 <code>dotnet lucene-cli.dll index list-high-freq-terms C:\lucene-index --f name -n 30</code>
 
@@ -356,6 +378,8 @@ The directory of the index. If omitted, it defaults to the current working direc
 Prints out a short help for the command.
 
 ### Example
+
+List the segments in the index located at `X:\lucene-index\`:
 
 <code>dotnet lucene-cli.dll index list-segments X:\lucene-index</code>
 
@@ -395,6 +419,8 @@ Prints out a short help for the command.
 Recursively lists all descendant nodes.
 
 ### Example
+
+List the taxonomy statistics from the index located at `X:\category-taxonomy-index\`, viewing all descendant nodes:
 
 <code>dotnet lucene-cli.dll index list-taxonomy-stats X:\category-taxonomy-index -tree</code>
 
@@ -437,6 +463,8 @@ Prints out a short help for the command.
 
 ### Example
 
+List the term information from the index located at `C:\project-index\`:
+
 <code>dotnet lucene-cli.dll index list-term-info C:\project-index</code>
 
 
@@ -473,6 +501,8 @@ Two or more input index directories, separated by a space.
 Prints out a short help for the command.
 
 ### Example
+
+Merge the indexes `C:\product-index1` and `C:\product-index2` into an index located at `X:\merged-index`:
 
 <code>dotnet lucene-cli.dll index merge X:\merged-index C:\product-index1 C:\product-index2</code>
 
@@ -517,7 +547,7 @@ Prints out a short help for the command.
 
 `-n|--number-of-parts <NUMBER>`
 
-The number of parts (output indicies) to produce.
+The number of parts (output indices) to produce. If omitted, defaults to 2.
 
 `-s|--sequential`
 
@@ -525,7 +555,13 @@ Sequential doc-id range split (default is round-robin).
 
 ### Example
 
+Splits the 
+
+Split the index located at `X:\old-index\` sequentially, placing the resulting 2 indices into the `X:\new-index\` directory:
+
 <code>dotnet lucene-cli.dll index split X:\new-index X:\old-index --sequential</code>
+
+Split the index located at `T:\in\` into 4 parts and place them into the `T:\out\` directory:
 
 <code>dotnet lucene-cli.dll index split T:\out T:\in -n 4</code>
 
@@ -571,10 +607,14 @@ Verbose output.
 
 `-dir|--directory-type <DIRECTORY_TYPE>`
 
-The FSDirectory implementation to use. Defaults to the optional FSDirectory for your OS platform.
+The `FSDirectory` implementation to use. Defaults to the optional `FSDirectory` for your OS platform.
 
 ### Examples
 
+Upgrade the index format of the index located at `X:\lucene-index\` to the same version as this tool, using the `SimpleFSDirectory` implementation:
+
 <code>dotnet lucene-cli.dll index upgrade X:\lucene-index -dir SimpleFSDirectory</code>
+
+Upgrade the index located at `C:\indexes\category-index\` verbosely, deleting all but the last commit:
 
 <code>dotnet lucene-cli.dll index upgrade C:\indexes\category-index --verbose --delete-prior-commits</code>
