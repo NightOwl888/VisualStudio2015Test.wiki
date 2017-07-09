@@ -269,17 +269,13 @@ dotnet lucene-cli.dll index list-cfs <CFS_FILE_NAME> [-dir|--directory-type] [?|
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Prints the filename and size of each file within a given `.cfs` compound file. The .cfs compound file format is created using the CompoundFileDirectory from Lucene.Net.Misc.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`CFS_FILE_NAME`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The `.cfs` compound file containing words to parse.
 
 ### Options
 
@@ -287,13 +283,13 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
+`-dir|--directory-type <DIRECTORY_TYPE>`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+The FSDirectory implementation to use. If omitted, defaults to the optimal FSDirectory for your OS platform.
 
 ### Example
 
-`dotnet lucene-cli.dll index list-cfs test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll index list-cfs X:\categories -dir NIOFSDirectory`
 
 
 ---------------------------------
@@ -302,27 +298,24 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-high-freq-terms` - Lists the top `N` most frequent terms by document frequency.
+`index-list-high-freq-terms` - Lists the top *N* most frequent terms by document frequency.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-high-freq-terms <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index list-high-freq-terms [<INDEX_DIRECTORY>] [-t|--total-term-frequency] [-n|--number-of-terms] [-f|--field] [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Extracts the top *N* most frequent terms (by document frequency) from an existing Lucene index and reports their
+document frequency.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The directory of the index. If omitted, it defaults to the current working directory.
 
 ### Options
 
@@ -330,14 +323,23 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
+`-t|--total-term-frequency`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Specifies that both the document frequency and term frequency are reported, ordered by descending total term frequency.
 
-### Example
+`-n|--number-of-terms <NUMBER>`
 
-`dotnet lucene-cli.dll index list-high-freq-terms test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+The number of terms to consider. If omitted, defaults to 100.
 
+`-f|--field <FIELD>`
+
+The field to consider. If omitted, considers all fields.
+
+### Examples
+
+`dotnet lucene-cli.dll index list-high-freq-terms F:\product-index --total-term-frequency --field description`
+
+`dotnet lucene-cli.dll index list-high-freq-terms C:\lucene-index --f name -n 30`
 
 ---------------------------------
 
@@ -350,22 +352,18 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-segments <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index list-segments [<INDEX_DIRECTORY>] [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+After running this command to view segments, use [copy-segments](#copy-segments) to copy segments from one index directory to another or [delete-segments](#delete-segments) to remove segments from an index.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The directory of the index. If omitted, it defaults to the current working directory.
 
 ### Options
 
@@ -373,13 +371,9 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
-
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
-
 ### Example
 
-`dotnet lucene-cli.dll index list-segments test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll index list-segments X:\lucene-index`
 
 
 ---------------------------------
@@ -388,27 +382,25 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-taxonomy-stats` - Displays the taxonomy statistical informatino for a taxonomy index.
+`index-list-taxonomy-stats` - Displays the taxonomy statistical information for a taxonomy index.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-taxonomy-stats <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index list-taxonomy-stats [<INDEX_DIRECTORY>] [-tree|--show-tree] [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Prints how many ords are under each dimension.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+The directory of the index. If omitted, it defaults to the current working directory.
 
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+> **NOTE:** This directory must be a facet taxonomy directory for the command to succeed.
 
 ### Options
 
@@ -416,13 +408,13 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
+`-tree|--show-tree`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Recursively lists all descendant nodes.
 
 ### Example
 
-`dotnet lucene-cli.dll index list-taxonomy-stats test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll index list-taxonomy-stats X:\category-taxonomy-index -tree`
 
 
 ---------------------------------
@@ -431,27 +423,31 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-term-info` - Gets document frequency and total number of occurrences.
+`index-list-term-info` - Gets document frequency and total number of occurrences of a term.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-term-info <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index list-term-info <INDEX_DIRECTORY> <FIELD> <TERM> [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Gets document frequency and total number of occurrences (sum of the term frequency for each document) of a term.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+The directory of the index.
 
-`STEMMER_TABLE_FILE`
+`FIELD`
 
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The field to consider.
+
+`TERM`
+
+The term to consider.
 
 ### Options
 
@@ -459,13 +455,9 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
-
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
-
 ### Example
 
-`dotnet lucene-cli.dll index list-term-info test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll index list-term-info C:\project-index`
 
 
 ---------------------------------
@@ -479,22 +471,22 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index merge <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index merge <OUTPUT_DIRECTORY> <INPUT_DIRECTORIES> [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Merges the the input index directories into a combined index at the output directory path.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`OUTPUT_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+The output directory to merge the input indexes into.
 
-`STEMMER_TABLE_FILE`
+`INPUT_DIRECTORIES`
 
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+Two or more input index directories, separated by a space.
 
 ### Options
 
@@ -502,13 +494,9 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
-
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
-
 ### Example
 
-`dotnet lucene-cli.dll index merge test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll index merge X:\merged-index C:\product-index1 C:\product-index2`
 
 
 ---------------------------------
@@ -517,27 +505,33 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-split` - Splits an index into multiple parts.
+`index-split` - Splits an index into multiple equal parts.
 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index split <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index split <OUTPUT_DIRECTORY> <INPUT_DIRECTORIES> [-n|--number-of-parts] [-s|--sequential] [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Splits the input index into multiple equal parts. The method employed here uses IndexWriter.AddIndexes(IndexReader[]) where the input data comes from the input index with artificially applied deletes to the document ids that fall outside the selected partition.
+
+Deletes are only applied to a buffered list of deleted documents and don't affect the source index. This tool works also with read-only indexes.
+
+The disadvantage of this tool is that source index needs to be read as many times as there are parts to be created. The multiple passes may be slow.
+
+> **NOTE:** This tool is unaware of documents added automatically via IndexWriter.AddDocuments(IEnumerable&lt;IEnumerable&lt;IIndexableField&gt;&gt;, Analyzer) or IndexWriter.UpdateDocuments(Term, IEnumerable&lt;IEnumerable&lt;IIndexableField&gt;&gt;, Analyzer), which means it can easily break up such document groups.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`OUTPUT_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+Path to output directory to contain partial indexes.
 
-`STEMMER_TABLE_FILE`
+`INPUT_DIRECTORIES`
 
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The path of the source index, which can have deletions and can have multiple segments (or multiple readers). Multiple values can be supplied separated by a space.
 
 ### Options
 
@@ -545,13 +539,19 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
+`-n|--number-of-parts <NUMBER>`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+The number of parts (output indicies) to produce.
+
+`-s|--sequential`
+
+Sequential doc-id range split (default is round-robin).
 
 ### Example
 
-`dotnet lucene-cli.dll index split test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+`dotnet lucene-cli.dll index split X:\new-index X:\old-index --sequential`
+
+`dotnet lucene-cli.dll index split T:\out T:\in -n 4`
 
 ---------------------------------
 
@@ -564,22 +564,22 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index upgrade <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
+dotnet lucene-cli.dll index upgrade [<INDEX_DIRECTORY>] [-d|--delete-prior-commits] [-v|--verbose] [-dir|--directory-type] [?|-h|--help]
 ```
 
 ### Description
 
-See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
+This tool keeps only the last commit in an index; for this reason, if the incoming index has more than one commit, the tool refuses to run by default. Specify --delete-prior-commits to override this, allowing the tool to delete all but the last commit. 
+
+Specify an FSDirectory implementation through the --directory-type option to force its use. If not qualified by an AssemblyName, the Lucene.Net.dll assembly will be used. 
+
+> **WARNING:** This tool may reorder document IDs! Be sure to make a backup of your index before you use this. Also, ensure you are using the correct version of this utility to match your application's version of Lucene.Net. This operation cannot be reversed.
 
 ### Arguments
 
-`STEMMING_ALGORITHM`
+`INDEX_DIRECTORY`
 
-The name of the desired stemming algorithm to use. Possible values are `Multi` (which changes the stemmer to use the  MultiTrie2 rather than a Trie class to store its data) or `0` which instructs the stemmer to store the original data. Any other supplied value will use the default algorithm. See the [Egothor project documentation](http://egothor.sourceforge.net/) for more information.
-
-`STEMMER_TABLE_FILE`
-
-The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
+The directory of the index. If omitted, it defaults to the current working directory.
 
 ### Options
 
@@ -587,11 +587,20 @@ The path to a file containing a stemmer table. Multiple values can be supplied s
 
 Prints out a short help for the command.
 
-`-e|--encoding <ENCODING>`
+`-d|--delete-prior-commits`
 
-The file encoding used by the stemmer files. If not supplied, the default value is `UTF-8`. Note this value can alternatively be supplied by setting the environment variable `egothor.stemmer.charset`.
+Deletes prior commits.
 
-### Example
+`-v|--verbose`
 
-`dotnet lucene-cli.dll index upgrade test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+Verbose output.
 
+`-dir|--directory-type <DIRECTORY_TYPE>`
+
+The FSDirectory implementation to use. Defaults to the optional FSDirectory for your OS platform.
+
+### Examples
+
+`dotnet lucene-cli.dll index upgrade X:\lucene-index -dir SimpleFSDirectory`
+
+`dotnet lucene-cli.dll index upgrade C:\indexes\category-index --verbose --delete-prior-commits`
