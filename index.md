@@ -72,6 +72,7 @@ Check the index located at `X:\lucenenet-index\` verbosely, scanning only the se
 
 <code>dotnet lucene-cli.dll index check X:\lucenenet-index -v -s _1j_Lucene41_0 -s _2u_Lucene41_0</code>
 
+
 Check the index located at `C:\taxonomy\` using the `MMapDirectory` memory-mapped directory implementation:
 
 <code>dotnet lucene-cli.dll index check C:\taxonomy --directory-type MMapDirectory</code>
@@ -199,6 +200,7 @@ Extract the files from the compound file at `X:\lucene-index\_81.cfs` to the cur
 
 <code>dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_81.cfs</code>
 
+
 Extract the files from the compound file at `X:\lucene-index\_64.cfs` to the current working directory using the `SimpleFSDirectory` implementation:
 
 <code>dotnet lucene-cli.dll index extract-cfs X:\lucene-index\_64.cfs --directory-type SimpleFSDirectory</code>
@@ -254,6 +256,7 @@ Doesn't change the index, but reports any actions that would be taken if this op
 Check what a fix operation would do if run on the index located at `X:\product-index\`, using verbose output:
 
 <code>dotnet lucene-cli.dll index fix X:\product-index --verbose --dry-run</code>
+
 
 Fix the index located at `X:\product-index` and cross check term vectors:
 
@@ -344,6 +347,7 @@ The field to consider. If omitted, considers all fields.
 List the high frequency terms in the index located at `F:\product-index\` on the `description` field, reporting both document frequency and term frequency:
 
 <code>dotnet lucene-cli.dll index list-high-freq-terms F:\product-index --total-term-frequency --field description</code>
+
 
 List the high frequency terms in the index located at `C:\lucene-index\` on the `name` field, tracking 30 terms:
 
@@ -555,11 +559,10 @@ Sequential doc-id range split (default is round-robin).
 
 ### Example
 
-Splits the 
-
 Split the index located at `X:\old-index\` sequentially, placing the resulting 2 indices into the `X:\new-index\` directory:
 
 <code>dotnet lucene-cli.dll index split X:\new-index X:\old-index --sequential</code>
+
 
 Split the index located at `T:\in\` into 4 parts and place them into the `T:\out\` directory:
 
@@ -614,6 +617,7 @@ The `FSDirectory` implementation to use. Defaults to the optional `FSDirectory` 
 Upgrade the index format of the index located at `X:\lucene-index\` to the same version as this tool, using the `SimpleFSDirectory` implementation:
 
 <code>dotnet lucene-cli.dll index upgrade X:\lucene-index -dir SimpleFSDirectory</code>
+
 
 Upgrade the index located at `C:\indexes\category-index\` verbosely, deleting all but the last commit:
 
