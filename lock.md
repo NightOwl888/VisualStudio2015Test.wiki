@@ -47,7 +47,7 @@ The primary LockFactory implementation that we will use.
 
 `LOCK_DIRECTORY`
 
-The path to the lock directory (only utilized if LOCK_FACTORY_TYPE is set to SimpleFSLockFactory or NativeFSLockFactory).
+The path to the lock directory (only utilized if `LOCK_FACTORY_TYPE` is set to SimpleFSLockFactory or NativeFSLockFactory).
 
 `SLEEP_TIME_MS`
 
