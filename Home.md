@@ -4,7 +4,7 @@
 
 Utilities to manage specialized analyzers.
 
-## Subcommands
+## Commands
 
 - [stempel-compile-stems](#stempel-compile-stems)
 - [stempel-patch-stems](#stempel-patch-stems)
