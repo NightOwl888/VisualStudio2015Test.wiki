@@ -217,7 +217,7 @@ dotnet lucene-cli.dll index fix [<INDEX_DIRECTORY>] [-v|--verbose] [-c|--cross-c
 
 Basic tool to write a new segments file that removes reference to problematic segments. As this tool checks every byte in the index, on a large index it can take quite a long time to run.
 
-WARNING: This command should only be used on an emergency basis as it will cause documents (perhaps many) to be permanently removed from the index. Always make a backup copy of your index before running this! Do not run this tool on an index that is actively being written to. You have been warned!
+**WARNING:** This command should only be used on an emergency basis as it will cause documents (perhaps many) to be permanently removed from the index. Always make a backup copy of your index before running this! Do not run this tool on an index that is actively being written to. You have been warned!
 
 ### Arguments
 
@@ -264,7 +264,7 @@ Doesn't change the index, but reports any actions that would be taken if this op
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-cfs <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index list-cfs <CFS_FILE_NAME> [-dir|--directory-type] [?|-h|--help]
 ```
 
 ### Description
@@ -282,6 +282,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -303,7 +307,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-high-freq-terms <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index list-high-freq-terms <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -321,6 +325,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -342,7 +350,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-segments <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index list-segments <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -360,6 +368,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -381,7 +393,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-taxonomy-stats <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index list-taxonomy-stats <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -399,6 +411,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -420,7 +436,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index list-term-info <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index list-term-info <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -438,6 +454,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -459,7 +479,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index merge <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index merge <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -477,6 +497,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -498,7 +522,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index split <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index split <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -516,6 +540,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -536,7 +564,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll index upgrade <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll index upgrade <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -554,6 +582,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
