@@ -20,7 +20,7 @@ Utilities to manage specialized analyzers.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -38,6 +38,10 @@ The name of the desired stemming algorithm to use. Possible values are `Multi` (
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
@@ -59,7 +63,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll analysis stempel-patch-stems <STEMMER_TABLE_FILE> [-e|--encoding]
+dotnet lucene-cli.dll analysis stempel-patch-stems <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
 ```
 
 ### Description
@@ -73,6 +77,10 @@ See the [Egothor project documentation](http://egothor.sourceforge.net/) for mor
 The path to a file containing a stemmer table. Multiple values can be supplied separated by a space.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-e|--encoding <ENCODING>`
 
