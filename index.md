@@ -26,7 +26,7 @@ Utilities to manage specialized analyzers.
 
 ### Name
 
-`index-check` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-check` - Checks an index for problematic segments.
 
 ### Synopsis
 
@@ -65,7 +65,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-copy-segments` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-copy-segments` - Copies segments from one index to another index.
 
 ### Synopsis
 
@@ -104,7 +104,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-delete-segments` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-delete-segments` - Deletes segments from an index.
 
 ### Synopsis
 
@@ -143,7 +143,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-extract-cfs` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-extract-cfs` - Extracts sub-files from a `.cfs` compound file.
 
 ### Synopsis
 
@@ -182,7 +182,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-fix` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-fix` - Fixes an index by removing problematic segments.
 
 ### Synopsis
 
@@ -221,7 +221,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-cfs` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-list-cfs` - Lists sub-files from a `.cfs` compound file.
 
 ### Synopsis
 
@@ -260,7 +260,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-high-freq-terms` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-list-high-freq-terms` - Lists the top `N` most frequent terms by document frequency.
 
 ### Synopsis
 
@@ -299,7 +299,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-segments` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-list-segments` - Lists segments in an index.
 
 ### Synopsis
 
@@ -338,7 +338,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-taxonomy-stats` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-list-taxonomy-stats` - Displays the taxonomy statistical informatino for a taxonomy index.
 
 ### Synopsis
 
@@ -377,7 +377,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-list-term-info` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-list-term-info` - Gets document frequency and total number of occurrences.
 
 ### Synopsis
 
@@ -416,7 +416,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-merge` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-merge` - Merges multiple indexes into a single index.
 
 ### Synopsis
 
@@ -455,7 +455,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-split` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-split` - Splits an index into multiple parts.
 
 ### Synopsis
 
@@ -493,7 +493,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Name
 
-`index-upgrade` - Compiles a stemmer table for the Egothor stemmer in the Lucene.Net.Analysis.Stempel project.
+`index-upgrade` - Upgrades all segments of an index from previous Lucene.Net versions to the current segment file format.
 
 ### Synopsis
 
