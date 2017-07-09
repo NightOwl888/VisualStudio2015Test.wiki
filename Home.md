@@ -19,9 +19,7 @@ Utilities to manage specialized analyzers.
 
 ### Synopsis
 
-<code>
-dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
-</code>
+<code>dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]</code>
 
 ### Description
 
@@ -49,7 +47,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt`
+<code>dotnet lucene-cli.dll analysis stempel-compile-stems test X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt</code>
 
 
 ---------------------------------
@@ -62,9 +60,7 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Synopsis
 
-```
-dotnet lucene-cli.dll analysis stempel-patch-stems <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
-```
+<code>dotnet lucene-cli.dll analysis stempel-patch-stems <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]</code>
 
 ### Description
 
@@ -88,5 +84,5 @@ The file encoding used by the stemmer files. If not supplied, the default value 
 
 ### Example
 
-`dotnet lucene-cli.dll analysis stempel-patch-stems X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt --encoding UTF-16`
+<code>dotnet lucene-cli.dll analysis stempel-patch-stems X:\stemmer-data\table1.txt X:\stemmer-data\table2.txt --encoding UTF-16</code>
 
