@@ -72,7 +72,7 @@ Only check the specified segment(s). This can be specified multiple times, to ch
 
 `dotnet lucene-cli.dll index check X:\lucenenet-index -v -s _1j_Lucene41_0 -s _2u_Lucene41_0`
 
-`dotnet lucene-cli.dll index check C:\taxonomy --directory-type `MMapDirectory`
+`dotnet lucene-cli.dll index check C:\taxonomy --directory-type MMapDirectory`
 
 
 ---------------------------------
