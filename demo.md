@@ -27,10 +27,14 @@ Demos for various Lucene.Net functionality including C# code samples.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo associations-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo associations-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
@@ -56,10 +60,14 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo distance-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo distance-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
@@ -84,10 +92,14 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo expression-aggregation-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo expression-aggregation-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
@@ -113,7 +125,7 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo index-files <INDEX_DIRECTORY> <SOURCE_DIRECTORY> [-u|--update]
+dotnet lucene-cli.dll demo index-files <INDEX_DIRECTORY> <SOURCE_DIRECTORY> [-u|--update] [?|-h|--help]
 dotnet lucene-cli.dll demo index-files [-src|--view-source-code] [-out|--output-source-code]
 ```
 
@@ -132,6 +144,10 @@ The directory of the index.
 The source directory containing the files to index. This directory will be analyzed recursively.
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-u|--update`
 
@@ -161,10 +177,14 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo multi-category-lists-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo multi-category-lists-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
@@ -190,10 +210,14 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo range-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo range-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
@@ -218,7 +242,7 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo search-files <INDEX_DIRECTORY> [-f|--field] [-r|--repeat] [-qf|--queries-file] [-q|--query] [--raw] [-p|--page-size]
+dotnet lucene-cli.dll demo search-files <INDEX_DIRECTORY> [-f|--field] [-r|--repeat] [-qf|--queries-file] [-q|--query] [--raw] [-p|--page-size] [?|-h|--help]
 dotnet lucene-cli.dll demo search-files [-src|--view-source-code] [-out|--output-source-code]
 ```
 
@@ -235,6 +259,10 @@ Run the [index-files demo](#index-files) first to generate an index to search.
 The directory of the index that has previously been created using the [index-files demo](#index-files).
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-f|--field <FIELD>`
 
@@ -285,10 +313,14 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo simple-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo simple-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
@@ -314,10 +346,14 @@ Outputs the source code to the specified directory.
 ### Synopsis
 
 ```
-dotnet lucene-cli.dll demo simple-sorted-set-facets [-src|--view-source-code] [-out|--output-source-code]
+dotnet lucene-cli.dll demo simple-sorted-set-facets [-src|--view-source-code] [-out|--output-source-code] [?|-h|--help]
 ```
 
 ### Options
+
+`?|-h|--help`
+
+Prints out a short help for the command.
 
 `-src|--view-source-code`
 
