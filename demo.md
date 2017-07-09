@@ -4,7 +4,7 @@
 
 Demos for various Lucene.Net functionality including C# code samples.
 
-## Subcommands
+## Commands
 
 - [associations-facets](#associations-facets)
 - [distance-facets](#distance-facets)
