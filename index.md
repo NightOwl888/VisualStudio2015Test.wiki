@@ -30,9 +30,9 @@ Utilities to manage specialized analyzers.
 
 ### Synopsis
 
-```
+<code>
 dotnet lucene-cli.dll index check [<INDEX_DIRECTORY>] [-v|--verbose] [-c|--cross-check-term-vectors] [-dir|--directory-type] [-s|--segment] [?|-h|--help]
-```
+</code>
 
 ### Description
 
