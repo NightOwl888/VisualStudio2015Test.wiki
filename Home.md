@@ -21,7 +21,7 @@ Utilities to manage specialized analyzers.
 
 <code>
 dotnet lucene-cli.dll analysis stempel-compile-stems <STEMMING_ALGORITHM> <STEMMER_TABLE_FILE> [-e|--encoding] [?|-h|--help]
-</code
+</code>
 
 ### Description
 
