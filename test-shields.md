@@ -1,0 +1,1 @@
+[![Test](https://img.shields.io/nuget/vpre/Lucene.Net.Analysis.Common.svg)](https://www.nuget.org/packages/Lucene.Net.Analysis.Common)
