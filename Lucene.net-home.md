@@ -63,19 +63,26 @@ As of 4.8.0, Lucene.Net is now divided into several specialized sub-packages, al
 - [Lucene.Net.Suggest](https://www.nuget.org/packages/Lucene.Net.Suggest/) - Auto-suggest and Spellchecking support
 -->
 
-Current Version                    | Package Name                      | Description
-:---------------------------------:|:---------------------------------:|:-----------------------------:
-[![Lucene.Net.Analysis.Common](https://img.shields.io/nuget/vpre/Lucene.Net.Analysis.Common.svg)](https://www.nuget.org/packages/Lucene.Net.Analysis.Common) | [Lucene.Net.Analysis.Common](https://www.nuget.org/packages/Lucene.Net.Analysis.Common/) | Foobar
-
-<table>
-    <tr>
-		<td>[Lucene.Net.Analysis.Common](https://www.nuget.org/packages/Lucene.Net.Analysis.Common/)</td>
-		<td>[![Lucene.Net.Analysis.Common](https://img.shields.io/nuget/vpre/Lucene.Net.Analysis.Common.svg)](https://www.nuget.org/packages/Lucene.Net.Analysis.Common)</td>
-		<td>Analyzers for indexing content in different languages and domains</td>
-		
-    </tr>
-</table>
-
+Version                            | Package Name                      | Description
+:----------------------------------|:----------------------------------|:-----------------------------
+[![Lucene.Net](https://img.shields.io/nuget/vpre/Lucene.Net.svg)](https://www.nuget.org/packages/Lucene.Net) | [Lucene.Net](https://www.nuget.org/packages/Lucene.Net) | Lucene core library 
+[![Lucene.Net.Analysis.Common](https://img.shields.io/nuget/vpre/Lucene.Net.Analysis.Common.svg)](https://www.nuget.org/packages/Lucene.Net.Analysis.Common) | [Lucene.Net.Analysis.Common](https://www.nuget.org/packages/Lucene.Net.Analysis.Common) | Analyzers for indexing content in different languages and domains
+[![Lucene.Net.Analysis.Stempel](https://img.shields.io/nuget/vpre/Lucene.Net.Analysis.Stempel.svg)](https://www.nuget.org/packages/Lucene.Net.Analysis.Stempel) | [Lucene.Net.Analysis.Stempel](https://www.nuget.org/packages/Lucene.Net.Analysis.Stempel) | Analyzer for indexing Polish
+[![Lucene.Net.Classification](https://img.shields.io/nuget/vpre/Lucene.Net.Classification.svg)](https://www.nuget.org/packages/Lucene.Net.Classification) | [Lucene.Net.Classification](https://www.nuget.org/packages/Lucene.Net.Classification) | Classification module for Lucene
+[![Lucene.Net.Codecs](https://img.shields.io/nuget/vpre/Lucene.Net.Codecs.svg)](https://www.nuget.org/packages/Lucene.Net.Codecs) | [Lucene.Net.Codecs](https://www.nuget.org/packages/Lucene.Net.Codecs) | Lucene codecs and postings formats
+[![Lucene.Net.Expressions](https://img.shields.io/nuget/vpre/Lucene.Net.Expressions.svg)](https://www.nuget.org/packages/Lucene.Net.Expressions) | [Lucene.Net.Expressions](https://www.nuget.org/packages/Lucene.Net.Expressions) | Dynamically computed values to sort/facet/search on based on a pluggable grammar
+[![Lucene.Net.Facet](https://img.shields.io/nuget/vpre/Lucene.Net.Facet.svg)](https://www.nuget.org/packages/Lucene.Net.Facet) | [Lucene.Net.Facet](https://www.nuget.org/packages/Lucene.Net.Facet) | Faceted indexing and search capabilities
+[![Lucene.Net.Grouping](https://img.shields.io/nuget/vpre/Lucene.Net.Grouping.svg)](https://www.nuget.org/packages/Lucene.Net.Grouping) | [Lucene.Net.Grouping](https://www.nuget.org/packages/Lucene.Net.Grouping) | Collectors for grouping search results
+[![Lucene.Net.Highlighter](https://img.shields.io/nuget/vpre/Lucene.Net.Highlighter.svg)](https://www.nuget.org/packages/Lucene.Net.Highlighter) | [Lucene.Net.Highlighter](https://www.nuget.org/packages/Lucene.Net.Highlighter) | Highlights search keywords in results
+[![Lucene.Net.ICU](https://img.shields.io/nuget/vpre/Lucene.Net.ICU.svg)](https://www.nuget.org/packages/Lucene.Net.ICU) | [Lucene.Net.ICU](https://www.nuget.org/packages/Lucene.Net.ICU) | Specialized ICU (International Components for Unicode) analyzers and highlighters
+[![Lucene.Net.Join](https://img.shields.io/nuget/vpre/Lucene.Net.Join.svg)](https://www.nuget.org/packages/Lucene.Net.Join) | [Lucene.Net.Join](https://www.nuget.org/packages/Lucene.Net.Join) | Index-time and Query-time joins for normalized content
+[![Lucene.Net.Memory](https://img.shields.io/nuget/vpre/Lucene.Net.Memory.svg)](https://www.nuget.org/packages/Lucene.Net.Memory) | [Lucene.Net.Memory](https://www.nuget.org/packages/Lucene.Net.Memory) | Single-document in-memory index implementation
+[![Lucene.Net.Misc](https://img.shields.io/nuget/vpre/Lucene.Net.Misc.svg)](https://www.nuget.org/packages/Lucene.Net.Misc) | [Lucene.Net.Misc](https://www.nuget.org/packages/Lucene.Net.Misc) | Index tools and other miscellaneous code
+[![Lucene.Net.Queries](https://img.shields.io/nuget/vpre/Lucene.Net.Queries.svg)](https://www.nuget.org/packages/Lucene.Net.Queries) | [Lucene.Net.Queries](https://www.nuget.org/packages/Lucene.Net.Queries) | Filters and Queries that add to core Lucene
+[![Lucene.Net.QueryParser](https://img.shields.io/nuget/vpre/Lucene.Net.QueryParser.svg)](https://www.nuget.org/packages/Lucene.Net.QueryParser) | [Lucene.Net.QueryParser](https://www.nuget.org/packages/Lucene.Net.QueryParser) | Text to Query parsers and parsing framework
+[![Lucene.Net.Sandbox](https://img.shields.io/nuget/vpre/Lucene.Net.Sandbox.svg)](https://www.nuget.org/packages/Lucene.Net.Sandbox) | [Lucene.Net.Sandbox](https://www.nuget.org/packages/Lucene.Net.Sandbox) | Various third party contributions and new ideas
+[![Lucene.Net.Spatial](https://img.shields.io/nuget/vpre/Lucene.Net.Spatial.svg)](https://www.nuget.org/packages/Lucene.Net.Spatial) | [Lucene.Net.Spatial](https://www.nuget.org/packages/Lucene.Net.Spatial) | Geospatial search
+[![Lucene.Net.Suggest](https://img.shields.io/nuget/vpre/Lucene.Net.Suggest.svg)](https://www.nuget.org/packages/Lucene.Net.Suggest) | [Lucene.Net.Suggest](https://www.nuget.org/packages/Lucene.Net.Suggest) | Auto-suggest and Spellchecking support
 
 ## Documentation
 
